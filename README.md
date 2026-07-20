@@ -3,9 +3,9 @@
 Repositori ini dibuat untuk memenuhi tugas Ujian Praktikum Semester Genap mata kuliah **Penjaminan dan Keamanan Informasi**, Program Studi Teknik Informatika, Politeknik Purbaya.
 
 ## Identitas Mahasiswa
-- **Nama:** [Nama Anda]
-- **NIM:** [NIM Anda]
-- **Kelas/Semester:** 4A / Semester Genap
+- **Nama:** Kris Ardani
+- **NIM:** 2402059
+- **Kelas/Semester:** 4B / Semester Genap
 
 ## Deskripsi Tugas
 Melakukan proses rekognisi dan pemindaian jaringan menggunakan tools **Nmap** (Network Mapper) pada tiga server target yang telah ditentukan untuk mengidentifikasi port terbuka, layanan, deteksi sistem operasi, serta menganalisis potensi risiko keamanannya.
